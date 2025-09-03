@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onimi's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav-brand">Onimi</div>
+            <ul class="nav-links">
+                <li><a href="#home" data-nav="home">Home</a></li>
+                <li><a href="#about" data-nav="about">About</a></li>
+                <li><a href="#projects" data-nav="projects">Projects</a></li>
+                <li><a href="#contact" data-nav="contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+  
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm Onimi</h1>
+            <p class="hero-subtitle">12-Year-Old Aspiring Developer</p>
+            <p class="hero-description">
+                I love coding and creating cool websites!
+                Currently learning web development and exploring the amazing world of programming.
+            </p>
+        <!-- Inside the hero-content div, update the hero-buttons section -->
+        <div class="hero-buttons">
+            <a href="#about" class="cta-button">About Me</a>
+            <a href="#projects" class="cta-button">My Projects</a>
+            <a href="#contact" class="cta-button secondary">Get in Touch</a>
+        </div>
+        </div>
+    </section>
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="edit-about" id="about-text" contenteditable="true" spellcheck="true">
+                Click here to write something about yourself! Share your story, interests, and what makes you unique.
+            </div>
+            <button class="save-btn" onclick="saveAboutMe()">Save Changes</button>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3 contenteditable="true" class="project-title">Project 1</h3>
+                <p contenteditable="true" class="project-desc">Click to edit project description</p>
+                <input type="url" class="project-url" placeholder="Add project URL">
+                <button class="view-project">View Project</button>
+                <button class="save-project" onclick="saveProject(this)">Save Project</button>
+            </div>
+            <div class="project-card">
+                <h3 contenteditable="true" class="project-title">Project 2</h3>
+                <p contenteditable="true" class="project-desc">Click to edit project description</p>
+                <input type="url" class="project-url" placeholder="Add project URL">
+                <button class="view-project">View Project</button>
+                <button class="save-project" onclick="saveProject(this)">Save Project</button>
+            </div>
+            <div class="project-card">
+                <h3 contenteditable="true" class="project-title">Project 3</h3>
+                <p contenteditable="true" class="project-desc">Click to edit project description</p>
+                <input type="url" class="project-url" placeholder="Add project URL">
+                <button class="view-project">View Project</button>
+                <button class="save-project" onclick="saveProject(this)">Save Project</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form" onsubmit="sendEmail(event)">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+        <div id="success-message" class="message">Message sent successfully!</div>
+        <div id="error-message" class="message error">Please fill all fields correctly.</div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Onimi. All rights reserved.</p>
+    </footer>
+
+    <button id="scroll-top" class="scroll-top">↑</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
